@@ -6,7 +6,9 @@ A portfolio showcase of **Dark Rite**, a game and reusable RPG starter-kit proje
 
 ## Pact & Evolution demo 0.11.0
 
-[Download the latest Windows demo](https://github.com/alongkorn-commits/dark-rite-showcase/releases/tag/v0.11.0-demo).
+**[Play the browser demo (desktop and mobile)](https://alongkorn-commits.github.io/dark-rite-showcase/)** · [Download the latest Windows demo](https://github.com/alongkorn-commits/dark-rite-showcase/releases/tag/v0.11.0-demo).
+
+For phones, open the browser demo and rotate to landscape. Touch controls automatically adapt.
 
 Choose a voluntary occult oath, with distinct restrictions, bonuses and breach consequences. Unlock six advanced class paths, each with real combat mechanics, class-specific portrait and aura. Bank permanent coins after expeditions, buy rotating stock, sell or salvage gear, and transmute two same-rarity spare items into one new higher-tier item using coins.
 
@@ -46,7 +48,7 @@ All 13 regression suites passed. Six advanced paths cleared all 23 spirits and t
 
 [Download the Windows demo](https://github.com/alongkorn-commits/dark-rite-showcase/releases/tag/v0.9.1-demo). Extract the ZIP and open DarkRite.exe; no Godot install is required.
 
-Desktop retains the original keyboard/mouse HUD. Mobile web mode automatically adapts to a multitouch movement joystick, auto-aim, attack, dash, four skills, potion, inventory and blessing/build menus. Native Godot regression tests and a real exported WebAssembly build were tested in desktop Chrome and Android mobile touch emulation. Browser publication is being deployed.
+Desktop retains the original keyboard/mouse HUD. Mobile web mode automatically adapts to a multitouch movement joystick, auto-aim, attack, dash, four skills, potion, inventory and blessing/build menus. Native Godot regression tests and a real exported WebAssembly build were tested in desktop Chrome and Android mobile touch emulation. The latest browser demo is linked above.
 
 ![Actual exported web game in simulated Android landscape viewport](media/mobile_combat.png)
 
@@ -113,4 +115,4 @@ Godot 4.8 Stable (Windows, GL Compatibility). Automated regression suites for ga
 
 ## Release status
 
-This is a **portfolio showcase**, not a public source-code release or downloadable playable distribution. Game source, art masters and commercial package remain private. Browser export and a commercial release are planned after validation.
+This is a **portfolio showcase with a free playable demo**. The compiled Windows and browser demos are public; editable game source, art masters and the commercial package remain private. A commercial release is planned after validation.
