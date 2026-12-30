@@ -1,36 +1,29 @@
 # System Architecture
 
-Dark Rite uses a modular Godot scene and editable JSON data.
+Dark Rite uses modular Godot scenes, a separation of gameplay state and presentation, and validated data configuration.
 
-    Keyboard / mouse input
-              |
-      Gameplay controller -> Combat and enemy state
-              |                    |
-      Progression / loot / shop   Skill tuning
-              |                    |
-      Checkpoint system      Validated JSON configuration
-              |
-      Presentation: art, HUD, audio, VFX
+    Keyboard / mouse
+        |
+    Title and class selection
+        |
+    Gameplay controller
+        |-- Class-specific basic attacks and abilities
+        |-- Trap placement / arming / trigger rules
+        |-- Channeling / cancellation / healing
+        |-- Encounter state and enemy AI
+        |-- Progression, loot, equipment and merchant
+        |-- Versioned checkpoint
+        |
+    Presentation: sprite animation, layered VFX, HUD and audio
 
 ## Design decisions
 
-- The gameplay state is separated from rendering, allowing visual assets and presentation to change independently.
-- Abilities, enemies, items and encounter formations use editable data validated before loading.
-- The checkpoint file is versioned and validated; malformed data is rejected.
-- Enemy attacks use readable telegraphs; the logical movement plane and physical pixel rendering target are separate.
-- Automated QA includes smoke tests, simulated tactical playthrough, clean import and layout capture.
+- Original melee-focused combat remains available; the additional classes implement real mechanical differences rather than recolored skills.
+- Relic Master uses timed or armed ground traps with bounded placement, proximity triggering, area damage and control.
+- Temple Priest uses a channel state and progress indicator; mana and skill cooldown are committed at release, and dash can cancel a prayer. Movement is reduced while channeling.
+- Selection is accessible via mouse or keyboard; class identity persists between realms and old checkpoints migrate to Black Magic.
+- Artwork and presentation are separated from combat state, so animation and effect art can change independently of balance.
+- Enemy, loot, ability and encounter tuning are organized with validated data or class-specific rules.
+- Automated QA includes smoke, class-mechanics, effect-lifecycle and simulated tactical playthrough tests. Native Windows screenshots verify rendered class and skill artwork.
 
-## Illustrative skill configuration
-
-Example of the data-driven approach (not the full game source):
-
-    {
-      "name": "Example skill",
-      "cost": 10,
-      "cooldown": 1.2,
-      "range": 45,
-      "damage": 20,
-      "kind": "arc"
-    }
-
-Full source code and master assets remain private for future development and potential commercial release.
+Full game source and master artwork remain private for potential commercial distribution.
