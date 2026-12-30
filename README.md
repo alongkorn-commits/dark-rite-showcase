@@ -4,7 +4,27 @@
 
 A portfolio showcase of **Dark Rite**, a game and reusable RPG starter-kit project. Project owner: Alongkorn Kaeoklan. AI-assisted design, original artwork, implementation, and QA. The full game source and commercial asset masters are maintained separately in a private repository.
 
-## Playable demo 0.9.1
+## Village & Gear demo 0.10.0
+
+[Download the latest Windows demo](https://github.com/alongkorn-commits/dark-rite-showcase/releases/tag/v0.10.0-demo). Choose Enter Village to begin a persistent expedition; Quick Trial preserves the original standalone run.
+
+- Ban Khru village, three persistent rites, class mastery unlock at rank 3, shared essence economy.
+- Three class-specific equipment slots, five loot rarities, six randomized affixes, unique item illustrations, comparisons and safe salvage.
+- Randomized spirit formations across the three existing realms; guardians guarantee rare-or-better equipment.
+- Real rewards banked on completion or defeat, separate validated persistent profile and idempotent expedition settlement. Legacy checkpoints remain supported.
+- All 11 Godot regression suites passed; three action-only Village expeditions defeated all 23 spirits and three guardians, with 45 permanent essence and 9–10 recovered gear items. Desktop and simulated mobile touch WebAssembly QA passed.
+
+![Village hub](media/village.png)
+
+![Permanent altar](media/altar.png)
+
+![Armory and affix comparison](media/armory.png)
+
+![Actual completed expedition rewards](media/expedition_rewards.png)
+
+![Mobile viewport](media/mobile_village.png)
+
+## Previous playable demo 0.9.1
 
 [Download the Windows demo](https://github.com/alongkorn-commits/dark-rite-showcase/releases/tag/v0.9.1-demo). Extract the ZIP and open DarkRite.exe; no Godot install is required.
 
