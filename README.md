@@ -4,6 +4,16 @@
 
 A portfolio showcase of **Dark Rite**, a game and reusable RPG starter-kit project. Project owner: Alongkorn Kaeoklan. AI-assisted design, original artwork, implementation, and QA. The full game source and commercial asset masters are maintained separately in a private repository.
 
+## Playable demo 0.9.1
+
+[Download the Windows demo](https://github.com/alongkorn-commits/dark-rite-showcase/releases/tag/v0.9.1-demo). Extract the ZIP and open DarkRite.exe; no Godot install is required.
+
+Desktop retains the original keyboard/mouse HUD. Mobile web mode automatically adapts to a multitouch movement joystick, auto-aim, attack, dash, four skills, potion, inventory and blessing/build menus. Native Godot regression tests and a real exported WebAssembly build were tested in desktop Chrome and Android mobile touch emulation. Browser publication is being deployed.
+
+![Actual exported web game in simulated Android landscape viewport](media/mobile_combat.png)
+
+The public demo contains compiled runtime files; the private source and editable art masters are not distributed.
+
 ![Choose your discipline — native game capture](media/class_selection.png)
 
 *Actual Godot 4.8 screenshot on Windows, not a concept render.*
