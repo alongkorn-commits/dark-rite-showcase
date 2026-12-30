@@ -18,6 +18,14 @@ Each discipline has its own character art, four abilities, illustrated VFX, and 
 
 ![Native class combat screenshots](media/class_battle.png)
 
+## Roguelite progression: build a different run
+
+Level-ups pause combat and offer a choice of three weighted-random blessing cards. The pool has **22 gameplay-changing upgrades**: seven shared and five per discipline, with Common / Rare / Epic rarities and rank caps. Black Magic can gain a delayed echo slash, Relic Master can create chain-triggered trap explosions, and Temple Priest can reduce chant time or strengthen recovery. The build sheet displays active blessing ranks and effective combat statistics.
+
+![Native blessing choice screen](media/blessing_choice.png)
+
+![Native current build sheet](media/build_sheet.png)
+
 ## Project highlights
 
 - Four-direction character animation, directional melee, ranged and area attacks, tactical traps, channeling, healing, mana, and invulnerable dodge.
@@ -39,7 +47,7 @@ Each discipline has its own character art, four abilities, illustrated VFX, and 
 
 ## Engineering and validation
 
-Godot 4.8 Stable (Windows, GL Compatibility). Automated regression suites for gameplay, VFX, class selection, trap triggers, spell channeling, healing, and save migration passed. Action-only simulated playthroughs completed all three realms, all 23 enemies, and both camps on each of the three classes.
+Godot 4.8 Stable (Windows, GL Compatibility). Automated regression suites for gameplay, VFX, class selection, trap triggers, spell channeling, healing, run blessing mechanics, and save migration passed. The build regression suite checks weighted random deals, rank caps, queueing, and all 22 upgrade mechanics. Action-only simulated playthroughs completed all three realms, all 23 enemies, and both camps on each of the three classes, earning five blessing choices per run.
 
 [Architecture and data design](docs/architecture.md)
 
