@@ -4,7 +4,25 @@
 
 A portfolio showcase of **Dark Rite**, a game and reusable RPG starter-kit project. Project owner: Alongkorn Kaeoklan. AI-assisted design, original artwork, implementation, and QA. The full game source and commercial asset masters are maintained separately in a private repository.
 
-## Village & Gear demo 0.10.0
+## Pact & Evolution demo 0.11.0
+
+[Download the latest Windows demo](https://github.com/alongkorn-commits/dark-rite-showcase/releases/tag/v0.11.0-demo).
+
+Choose a voluntary occult oath, with distinct restrictions, bonuses and breach consequences. Unlock six advanced class paths, each with real combat mechanics, class-specific portrait and aura. Bank permanent coins after expeditions, buy rotating stock, sell or salvage gear, and transmute two same-rarity spare items into one new higher-tier item using coins.
+
+All 13 regression suites passed. Six advanced paths cleared all 23 spirits and three guardians with their oath intact, receiving 55 essence, 314–324 banked coins and 9–10 items per test expedition. Exported desktop and iPhone-sized touch emulation passed; actual device testing remains separate.
+
+![Optional oaths and advanced paths](media/pact_paths_active.png)
+
+![Village market](media/pact_market.png)
+
+![Alchemy preview](media/pact_alchemy.png)
+
+![Actual completed oath expedition rewards](media/pact_victory_real.png)
+
+![Mobile pact view](media/pact_mobile_paths.png)
+
+## Previous Village & Gear demo 0.10.0
 
 [Download the latest Windows demo](https://github.com/alongkorn-commits/dark-rite-showcase/releases/tag/v0.10.0-demo). Choose Enter Village to begin a persistent expedition; Quick Trial preserves the original standalone run.
 
