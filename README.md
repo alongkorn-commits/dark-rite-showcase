@@ -26,10 +26,22 @@ Level-ups pause combat and offer a choice of three weighted-random blessing card
 
 ![Native current build sheet](media/build_sheet.png)
 
+## Three guardians inspired by Thai folklore
+
+Each realm concludes with an original illustrated **two-phase boss**. Attacks have visible tells and real hit mechanics, followed by a vulnerability window where all three classes can deal additional damage.
+
+| Rain Shrine | Drowned Crypt | Guardian Sanctum |
+|---|---|---|
+| **Krahang Wind Hunter**: telegraphed charge, crosswinds and a recoverable moving swoop. | **Krasue Lantern Queen**: fan volleys of spectral projectiles and staggered haunted floor zones. | **Yaksha Gatekeeper**: earth slam, expanding shockwaves and a stronger enraged phase. |
+
+![Native boss encounter screenshots](media/realm_bosses.png)
+
+*Controlled native gameplay QA captures; the attacks, health bars, phase indicators and exposure windows use the real combat state.*
+
 ## Project highlights
 
 - Four-direction character animation, directional melee, ranged and area attacks, tactical traps, channeling, healing, mana, and invulnerable dodge.
-- Three pixel-art realms, six encounters, 23 spirits, and a telegraphed two-phase guardian encounter.
+- Three pixel-art realms, six encounters, 23 spirits and three distinct two-phase guardian encounters.
 - Expanding combat art library: hand-illustrated-style original AI-generated sprite sheets, dedicated keyframes, interpolated transforms and opacity, and class-specific artwork.
 - Data-driven dark-magic abilities, enemy and encounter definitions with safe validation; separate class rules and skill sets.
 - Four relic rarities, XP, leveling, equipment, consumables, merchant camps, and versioned checkpoints.
@@ -47,7 +59,7 @@ Level-ups pause combat and offer a choice of three weighted-random blessing card
 
 ## Engineering and validation
 
-Godot 4.8 Stable (Windows, GL Compatibility). Automated regression suites for gameplay, VFX, class selection, trap triggers, spell channeling, healing, run blessing mechanics, and save migration passed. The build regression suite checks weighted random deals, rank caps, queueing, and all 22 upgrade mechanics. Action-only simulated playthroughs completed all three realms, all 23 enemies, and both camps on each of the three classes, earning five blessing choices per run.
+Godot 4.8 Stable (Windows, GL Compatibility). Automated regression suites for gameplay, VFX, class selection, trap triggers, spell channeling, healing, run blessing mechanics, and save migration passed. The build regression suite checks weighted random deals, rank caps, queueing, and all 22 upgrade mechanics. The guardian suite verifies telegraphs, active collisions, phases, recovery, projectiles, rewards and validated formations. Action-only simulated playthroughs completed all three realms, all 23 enemies, all three guardians, and both camps on each of the three classes, earning five blessing choices per run.
 
 [Architecture and data design](docs/architecture.md)
 

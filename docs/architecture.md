@@ -10,7 +10,7 @@ Dark Rite uses modular Godot scenes, a separation of gameplay state and presenta
         |-- Class-specific basic attacks and abilities
         |-- Trap placement / arming / trigger rules
         |-- Channeling / cancellation / healing
-        |-- Encounter state and enemy AI
+        |-- Encounter state, guardian phase/telegraph/recovery state machines and enemy AI
         |-- Progression, random blessing builds, loot, equipment and merchant
         |-- Versioned checkpoint
         |
@@ -24,6 +24,6 @@ Dark Rite uses modular Godot scenes, a separation of gameplay state and presenta
 - Selection is accessible via mouse or keyboard; class identity persists between realms and old checkpoints migrate to Black Magic.
 - Artwork and presentation are separated from combat state, so animation and effect art can change independently of balance.
 - Enemy, loot, ability and encounter tuning are organized with validated data or class-specific rules.
-- Weighted deals guarantee class and shared options when available, exclude duplicates and capped ranks, and pause action until a choice. Checkpoints validate the run build and pending offers. Automated QA includes smoke, class-mechanics, VFX, build regression and simulated tactical playthrough tests. Native Windows screenshots verify rendered class and skill artwork.
+- Weighted deals guarantee class and shared options when available, exclude duplicates and capped ranks, and pause action until a choice. Checkpoints validate the run build and pending offers. Guardian attack states separate telegraph, active hit mechanics, phase changes, recovery and cleanup. Native screenshots and automated encounter tests verify actual behavior. Automated QA includes smoke, class-mechanics, VFX, build, guardian and simulated tactical playthrough tests. Native Windows screenshots verify rendered class and skill artwork.
 
 Full game source and master artwork remain private for potential commercial distribution.
