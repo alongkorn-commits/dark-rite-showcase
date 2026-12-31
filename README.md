@@ -4,6 +4,14 @@
 
 A portfolio showcase of **Dark Rite**, a game and reusable RPG starter-kit project. Project owner: Alongkorn Kaeoklan. AI-assisted design, original artwork, implementation, and QA. The full game source and commercial asset masters are maintained separately in a private repository.
 
+## Guardian Practice 0.22.0
+Learn each of six genuine guardian fights from Hunts > Hunter Journal, using a fixed borrowed kit for the selected class. First guardian available immediately; discover later guardians during an expedition. Individual class best times and clears, instant retry, no rewards or expedition progress. All three disciplines cleared both first and final boss using action-only tests, and 32 native regression suites passed.
+
+![Guardian practice in the Hunter Journal](media/practice_journal.png)
+![Practice result](media/practice_result.png)
+
+[Windows demo 0.22.0](https://github.com/alongkorn-commits/dark-rite-showcase/releases/tag/v0.22.0-demo)
+
 ## Clean Home & Spirit Village 0.21.0
 A focused, cinematic Home screen with a single main Play action and clear Continue, Quick Trial and Guide. Village now has a compact hunter card, ritual preparation panel and four navigation categories: Village, Workshop, Powers, Hunts. All eight existing pages remain available through their group. 30 native regression suites passed, including navigation, modes, class choices, deep route launch and legacy save protection.
 
