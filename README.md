@@ -6,7 +6,7 @@ A portfolio showcase of **Dark Rite**, a game and reusable RPG starter-kit proje
 
 ## Relics of the Six Guardians 0.13.0
 
-[Download Windows 0.13.0](https://github.com/alongkorn-commits/dark-rite-showcase/releases/tag/v0.13.0-demo) · [Play the browser demo](https://alongkorn-commits.github.io/dark-rite-showcase/) (latest web update deploying).
+[Download Windows 0.13.0](https://github.com/alongkorn-commits/dark-rite-showcase/releases/tag/v0.13.0-demo) · [Play the browser demo](https://alongkorn-commits.github.io/dark-rite-showcase/) (desktop and mobile, rotate phones to landscape).
 
 Each boss in a Village Expedition guarantees a signature item with unique original art and an actual mechanical effect. Krahang: haste; Krasue: mana regeneration; Yaksha: ward; Nang Tani: HP/regeneration; Pret: Bloodfang weapon (5% life steal); Garuda: Celestial Feather (+12% attack). All six bosses independently have a 0.00001% (1 in 10 million) chance of a bonus class-specific SSS+ weapon: +40% total attack, 8% life steal. Protected from sale, salvage and crafting; retained even with a full normal bag. No real-money mechanics.
 
