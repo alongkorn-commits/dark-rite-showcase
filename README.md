@@ -4,6 +4,15 @@
 
 A portfolio showcase of **Dark Rite**, a game and reusable RPG starter-kit project. Project owner: Alongkorn Kaeoklan. AI-assisted design, original artwork, implementation, and QA. The full game source and commercial asset masters are maintained separately in a private repository.
 
+## Clean Home & Spirit Village 0.21.0
+A focused, cinematic Home screen with a single main Play action and clear Continue, Quick Trial and Guide. Village now has a compact hunter card, ritual preparation panel and four navigation categories: Village, Workshop, Powers, Hunts. All eight existing pages remain available through their group. 30 native regression suites passed, including navigation, modes, class choices, deep route launch and legacy save protection.
+
+![Redesigned Home](media/home_mobile_title.png)
+![Redesigned Village](media/home_mobile_village.png)
+![Workshop navigation](media/home_group_2.png)
+
+[Windows demo 0.21.0](https://github.com/alongkorn-commits/dark-rite-showcase/releases/tag/v0.21.0-demo)
+
 ## Clean Mobile Combat & Menus 0.20.0
 New purpose-built mobile control layout: fixed left joystick, distinct utility/skill docks, large right attack and dash, unobstructed arena center. Full-screen bag with temporary vs recovered gear, paginated equipment and clear actions; paginated blessings and skill details with costs/cooldowns/description. Desktop controls preserved. 29 native regression suites and real exported desktop/mobile touch browser checks passed.
 
