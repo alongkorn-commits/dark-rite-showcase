@@ -4,6 +4,16 @@
 
 A portfolio showcase of **Dark Rite**, a game and reusable RPG starter-kit project. Project owner: Alongkorn Kaeoklan. AI-assisted design, original artwork, implementation, and QA. The full game source and commercial asset masters are maintained separately in a private repository.
 
+## Thai / English, Equipment Insight and Class Guide 0.23.0
+Switch between English and Thai from Home; localization preference is independent of the game save. Improved Armory displays actual post-equip totals and gains/losses after caps, Market previews the same build without buying. Class guide shows recommended stats and each class's four skills with descriptions, base MP, cooldown, damage and chant. Equipment glossary included. No new modes or balance changes. All 33 native suites passed; desktop and simulated mobile web navigation and language persistence verified.
+
+![Thai Home](media/insight_home_th.png)
+![Thai class guide](media/insight_class_th.png)
+![Thai skill detail](media/insight_skills_th.png)
+![Thai Armory](media/insight_armory_th.png)
+
+[Windows demo 0.23.0](https://github.com/alongkorn-commits/dark-rite-showcase/releases/tag/v0.23.0-demo)
+
 ## Guardian Practice 0.22.0
 Learn each of six genuine guardian fights from Hunts > Hunter Journal, using a fixed borrowed kit for the selected class. First guardian available immediately; discover later guardians during an expedition. Individual class best times and clears, instant retry, no rewards or expedition progress. All three disciplines cleared both first and final boss using action-only tests, and 32 native regression suites passed.
 
