@@ -4,11 +4,20 @@
 
 A portfolio showcase of **Dark Rite**, a game and reusable RPG starter-kit project. Project owner: Alongkorn Kaeoklan. AI-assisted design, original artwork, implementation, and QA. The full game source and commercial asset masters are maintained separately in a private repository.
 
+## Hunter Preparation & Combat Readability 0.27.0
+A compact context-aware preparation action in the existing Village panel uses real owned equipment, class, actual capped stat changes and affordable forge costs. It opens the existing Armory, Set Planner, Forge, Rites or Journal; no automatic equipment change or spend. Choosing a valid nine-realm route stays selected during prep, while losing the eligibility gate safely returns to Training. A new personal danger ring and boss-line alert show possible imminent attack collision even behind mobile thumb controls, without changing enemy behavior, hitboxes or difficulty. 39 native suites passed: all three Epic-geared classes banked a first Garuda victory and cleared Naga on the next run without SSS+ or additional spending. Real exported touch Web used that banked profile, reviewed and confirmed exact equipment, retained nine realms and preserved currency, gear and progress across two browser restarts. Old save migration also passed; physical phone runtime not tested.
+
+**[Play latest browser demo](https://alongkorn-commits.github.io/dark-rite-showcase/)** | [Windows demo 0.27.0](https://github.com/alongkorn-commits/dark-rite-showcase/releases/tag/v0.27.0-demo)
+
+![Preparation recommendation after the first actual Garuda victory](media/readiness_post_garuda_web.png)
+![Review actual set trade-offs before equipping](media/readiness_set_review_web.png)
+![Personal danger warning visible even under edge controls](media/readiness_danger_native.png)
+
 ## Mythic Realms & Wider Combat View 0.26.0
 Three new original Thai folklore-inspired arenas and solo elite guardians: Naga Palace, Blood Moon Shrines (Phi Tai Hong), and Abyssal Throne (Mara). Existing route selector now offers 3 / 6 / 9 realms; nine requires the Deep gear gate and a banked Garuda kill. Three new illustrated guaranteed Epic+ signatures, unchanged SSS+ 1 in 10,000,000, paged 27-signature Journal and reward-free practice for the new guardians. Combat floor is 16% larger, compact transparent mobile utility and action buttons keep their full touch targets; hero and ordinary spirits are visually smaller while boss silhouettes remain large. Both languages supported.
 37 native QA suites passed: all three classes completed the nine-realm route with legitimate fully farmed and enhanced gear; minimum gear failed. Real exported Windows startup, simulated iPhone touch Web checkpoint continuation, route choice, journal and practice tested. New and legacy save persistence verified across process restarts; no actual mobile hardware test.
 
-**[Play latest browser demo](https://alongkorn-commits.github.io/dark-rite-showcase/)** | [Windows demo 0.26.0](https://github.com/alongkorn-commits/dark-rite-showcase/releases/tag/v0.26.0-demo)
+[Play browser demo (latest)](https://alongkorn-commits.github.io/dark-rite-showcase/) | [Windows demo 0.26.0](https://github.com/alongkorn-commits/dark-rite-showcase/releases/tag/v0.26.0-demo)
 
 ![Naga Palace on an actual exported mobile Web build](media/mythic_naga_web.png)
 ![Mara in reward-free practice](media/mythic_mara_web.png)
