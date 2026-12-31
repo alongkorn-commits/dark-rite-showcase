@@ -4,7 +4,20 @@
 
 A portfolio showcase of **Dark Rite**, a game and reusable RPG starter-kit project. Project owner: Alongkorn Kaeoklan. AI-assisted design, original artwork, implementation, and QA. The full game source and commercial asset masters are maintained separately in a private repository.
 
-## Hunter Journal & Bounties 0.14.0
+## First Hunt & Safe Retreat 0.15.0
+
+[Download Windows 0.15.0](https://github.com/alongkorn-commits/dark-rite-showcase/releases/tag/v0.15.0-demo) · [Play the browser demo](https://alongkorn-commits.github.io/dark-rite-showcase/) (latest web update deploying).
+
+The Hunter's Guide explains class abilities, controls and the village loop; the village shows per-class progress toward Deep Rite and the next goal. After any cleared realm, BANK & RETURN (confirm twice) safely preserves earned coin, Essence and equipment, without victory bonus. Training victories remain required for Deep Rite. SSS+ stays optional.
+
+19 automated native suites passed. Three fresh-profile action-only runs defeated the first guardian, banked a bounty and reopened twice without duplicate progress. A real 0.13 QA export generated a legacy profile and pending checkpoint; both migrated in the actual current WebAssembly build using touch controls. Two complete browser restarts retained exactly the expected currency, gear and one claimed reward. Browser test uses an isolated QA profile; physical iPhone testing remains separate.
+
+![Illustrated discipline guide](media/onboarding_guide_classes.png)
+![Live Deep Rite requirements](media/onboarding_checklist.png)
+![Exported Web safe camp return](media/web_migration_camp.png)
+![Exported browser journal after second reopen (QA profile)](media/web_reopen_journal_2.png)
+
+## Previous Hunter Journal & Bounties 0.14.0
 
 [Download Windows 0.14.0](https://github.com/alongkorn-commits/dark-rite-showcase/releases/tag/v0.14.0-demo) · [Play the browser demo](https://alongkorn-commits.github.io/dark-rite-showcase/) (desktop and mobile, rotate phones to landscape).
 
