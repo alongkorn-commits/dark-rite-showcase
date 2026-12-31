@@ -4,9 +4,21 @@
 
 A portfolio showcase of **Dark Rite**, a game and reusable RPG starter-kit project. Project owner: Alongkorn Kaeoklan. AI-assisted design, original artwork, implementation, and QA. The full game source and commercial asset masters are maintained separately in a private repository.
 
-## Six Realms: Deep Rite 0.12.0
+## Relics of the Six Guardians 0.13.0
 
-[Download Windows 0.12.0](https://github.com/alongkorn-commits/dark-rite-showcase/releases/tag/v0.12.0-demo) · [Play browser demo](https://alongkorn-commits.github.io/dark-rite-showcase/) (web update deploying).
+[Download Windows 0.13.0](https://github.com/alongkorn-commits/dark-rite-showcase/releases/tag/v0.13.0-demo) · [Play the browser demo](https://alongkorn-commits.github.io/dark-rite-showcase/) (latest web update deploying).
+
+Each boss in a Village Expedition guarantees a signature item with unique original art and an actual mechanical effect. Krahang: haste; Krasue: mana regeneration; Yaksha: ward; Nang Tani: HP/regeneration; Pret: Bloodfang weapon (5% life steal); Garuda: Celestial Feather (+12% attack). All six bosses independently have a 0.00001% (1 in 10 million) chance of a bonus class-specific SSS+ weapon: +40% total attack, 8% life steal. Protected from sale, salvage and crafting; retained even with a full normal bag. No real-money mechanics.
+
+16 automated regression suites passed, including all 18 class-specific boss drops, SSS+ probability boundary, actual damage/healing, save compatibility and full-bag protection. Desktop/mobile Chrome emulation of the exported runtime passed.
+
+![SSS+ weapon detail, controlled QA fixture (not a randomly earned drop)](media/loot_sss_item.png)
+
+![Bloodfang weapon detail, QA fixture](media/loot_bloodfang.png)
+
+## Previous Six Realms: Deep Rite 0.12.0
+
+[Download Windows 0.12.0](https://github.com/alongkorn-commits/dark-rite-showcase/releases/tag/v0.12.0-demo) · See the newest browser build above.
 
 Three new solo guardians and original Thai-inspired arenas: Nang Tani (Banyan Grove), Pret (Ashen Crematorium), Fallen Garuda (Celestial Gate). First complete the training route, reach Power III and equip two rare-or-better items on the chosen class to unlock Deep Rite. Three-phase elite boss patterns, armor and exposure, final frenzy at 25% HP, guaranteed Epic+ gear. Class balance buffs: Black Magic +22% movement / faster dash; Temple Priest -28% chant duration and -15% skill cooldown; Relic Master +25% trap damage and brief concealment on dash.
 
