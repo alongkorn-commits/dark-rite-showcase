@@ -6,7 +6,7 @@ A portfolio showcase of **Dark Rite**, a game and reusable RPG starter-kit proje
 
 ## First Hunt & Safe Retreat 0.15.0
 
-[Download Windows 0.15.0](https://github.com/alongkorn-commits/dark-rite-showcase/releases/tag/v0.15.0-demo) · [Play the browser demo](https://alongkorn-commits.github.io/dark-rite-showcase/) (latest web update deploying).
+[Download Windows 0.15.0](https://github.com/alongkorn-commits/dark-rite-showcase/releases/tag/v0.15.0-demo) · [Play the browser demo](https://alongkorn-commits.github.io/dark-rite-showcase/) (desktop and mobile, rotate phones to landscape).
 
 The Hunter's Guide explains class abilities, controls and the village loop; the village shows per-class progress toward Deep Rite and the next goal. After any cleared realm, BANK & RETURN (confirm twice) safely preserves earned coin, Essence and equipment, without victory bonus. Training victories remain required for Deep Rite. SSS+ stays optional.
 
