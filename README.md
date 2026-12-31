@@ -4,6 +4,17 @@
 
 A portfolio showcase of **Dark Rite**, a game and reusable RPG starter-kit project. Project owner: Alongkorn Kaeoklan. AI-assisted design, original artwork, implementation, and QA. The full game source and commercial asset masters are maintained separately in a private repository.
 
+## Mythic Realms & Wider Combat View 0.26.0
+Three new original Thai folklore-inspired arenas and solo elite guardians: Naga Palace, Blood Moon Shrines (Phi Tai Hong), and Abyssal Throne (Mara). Existing route selector now offers 3 / 6 / 9 realms; nine requires the Deep gear gate and a banked Garuda kill. Three new illustrated guaranteed Epic+ signatures, unchanged SSS+ 1 in 10,000,000, paged 27-signature Journal and reward-free practice for the new guardians. Combat floor is 16% larger, compact transparent mobile utility and action buttons keep their full touch targets; hero and ordinary spirits are visually smaller while boss silhouettes remain large. Both languages supported.
+37 native QA suites passed: all three classes completed the nine-realm route with legitimate fully farmed and enhanced gear; minimum gear failed. Real exported Windows startup, simulated iPhone touch Web checkpoint continuation, route choice, journal and practice tested. New and legacy save persistence verified across process restarts; no actual mobile hardware test.
+
+**[Play latest browser demo](https://alongkorn-commits.github.io/dark-rite-showcase/)** | [Windows demo 0.26.0](https://github.com/alongkorn-commits/dark-rite-showcase/releases/tag/v0.26.0-demo)
+
+![Naga Palace on an actual exported mobile Web build](media/mythic_naga_web.png)
+![Mara in reward-free practice](media/mythic_mara_web.png)
+![New Naga signature and guardian journal](media/mythic_journal_web.png)
+![Nine-realm route selector](media/mythic_route_web.png)
+
 ## Set Source Planner 0.25.0
 Tap a set family to see owned or missing slots, accurate guardian signature sources, alternate owned items and actual capped full-build preview. Complete-set equip requires review and validates all three item IDs; incomplete sets never cause partial changes. No new modes, lost equipment or spent currency. The Hunter Journal identifies each signature's family. 35 native regression suites and actual exported touch-browser persistence checks passed in Thai and English.
 
@@ -142,7 +153,7 @@ All 15 automated suites passed. Three fully farmed class test expeditions cleare
 
 ## Previous Pact & Evolution demo 0.11.0
 
-**[Play the browser demo (desktop and mobile)](https://alongkorn-commits.github.io/dark-rite-showcase/)** · [Download the latest Windows demo](https://github.com/alongkorn-commits/dark-rite-showcase/releases/tag/v0.11.0-demo).
+**[Play the browser demo (desktop and mobile)](https://alongkorn-commits.github.io/dark-rite-showcase/)** · [Download this historical Windows demo](https://github.com/alongkorn-commits/dark-rite-showcase/releases/tag/v0.11.0-demo).
 
 For phones, open the browser demo and rotate to landscape. Touch controls automatically adapt.
 
@@ -162,7 +173,7 @@ All 13 regression suites passed. Six advanced paths cleared all 23 spirits and t
 
 ## Previous Village & Gear demo 0.10.0
 
-[Download the latest Windows demo](https://github.com/alongkorn-commits/dark-rite-showcase/releases/tag/v0.10.0-demo). Choose Enter Village to begin a persistent expedition; Quick Trial preserves the original standalone run.
+[Download this historical Windows demo](https://github.com/alongkorn-commits/dark-rite-showcase/releases/tag/v0.10.0-demo). Choose Enter Village to begin a persistent expedition; Quick Trial preserves the original standalone run.
 
 - Ban Khru village, three persistent rites, class mastery unlock at rank 3, shared essence economy.
 - Three class-specific equipment slots, five loot rarities, six randomized affixes, unique item illustrations, comparisons and safe salvage.
