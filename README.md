@@ -4,6 +4,14 @@
 
 A portfolio showcase of **Dark Rite**, a game and reusable RPG starter-kit project. Project owner: Alongkorn Kaeoklan. AI-assisted design, original artwork, implementation, and QA. The full game source and commercial asset masters are maintained separately in a private repository.
 
+## Rotating Hunt Contracts 0.17.0
+Nine optional objectives, three rotating tiers. Select from the Village contract board before entering the rite: guardian hunts, skill practice, gear recovery, no-potion challenges and full victories. Extra Essence and coins bank only after an eligible safe return or victory, with receipt-protected progression. 23 native regression suites passed, including three complete first hunts and duplicate reward protection.
+
+![Contract board](media/contract_selected.png)
+![Contract tracking during combat](media/contract_progress.png)
+
+[Windows demo 0.17.0](https://github.com/alongkorn-commits/dark-rite-showcase/releases/tag/v0.17.0-demo)
+
 ## Spirit Companions 0.16.0
 Six animated guardian companions, one active per expedition. Unlock by banked hunts and collected guardian signature gear, rank up with Essence. Strike, mana recovery, guard, area slow, recovery strike, or multi-target attacks. 21 native regression suites passed. No SSS+ required; unchanged 1-in-10-million bonus roll.
 
