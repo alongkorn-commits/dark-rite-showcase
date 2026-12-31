@@ -4,6 +4,15 @@
 
 A portfolio showcase of **Dark Rite**, a game and reusable RPG starter-kit project. Project owner: Alongkorn Kaeoklan. AI-assisted design, original artwork, implementation, and QA. The full game source and commercial asset masters are maintained separately in a private repository.
 
+## Yantra Vigil & Spirit Gauntlet 0.18.0
+Two distinct modes in addition to Expedition. Guard a destructible ritual seal in Yantra Vigil and fight only the named guardians in the timed Spirit Gauntlet. Separate records, bonus rewards, legacy save compatibility, and the existing six-realm progression gate. 26 native regression suites passed. Three disciplines cleared both new modes and farmed builds cleared the six-guardian Gauntlet.
+
+![Mode selection](media/mode_picker.png)
+![Defend the Yantra seal](media/mode_vigil.png)
+![Fight a solo guardian](media/mode_gauntlet.png)
+
+[Windows demo 0.18.0](https://github.com/alongkorn-commits/dark-rite-showcase/releases/tag/v0.18.0-demo)
+
 ## Rotating Hunt Contracts 0.17.0
 Nine optional objectives, three rotating tiers. Select from the Village contract board before entering the rite: guardian hunts, skill practice, gear recovery, no-potion challenges and full victories. Extra Essence and coins bank only after an eligible safe return or victory, with receipt-protected progression. 23 native regression suites passed, including three complete first hunts and duplicate reward protection.
 
