@@ -4,6 +4,15 @@
 
 A portfolio showcase of **Dark Rite**, a game and reusable RPG starter-kit project. Project owner: Alongkorn Kaeoklan. AI-assisted design, original artwork, implementation, and QA. The full game source and commercial asset masters are maintained separately in a private repository.
 
+## Equipment Sets, Enhancement Forge & Saved Builds 0.24.0
+Six distinct Rare+ equipment sets, two per discipline, with actual two-piece stat and three-piece combat bonuses. Workshop Armory has an expandable rarity/set/protection filter, item locking, three saved equipment/path builds per class and two focused nested pages for sets and forge. Guaranteed enhancement to +5 and up to 20 reviewed single-affix rerolls, preserving class, rarity, set and identity. No real payments or new game modes. 34 native regression suites passed and actual exported touch-browser save/reopen checks preserved exactly two Build saves, enhancements, locks and currency.
+
+![Armory and item set comparison](media/workshop_armory_th.png)
+![Equipment sets and saved Builds](media/workshop_sets_th.png)
+![Forge comparison and affix reroll](media/workshop_forge_done_th.png)
+
+[Windows demo 0.24.0](https://github.com/alongkorn-commits/dark-rite-showcase/releases/tag/v0.24.0-demo)
+
 ## Thai / English, Equipment Insight and Class Guide 0.23.0
 Switch between English and Thai from Home; localization preference is independent of the game save. Improved Armory displays actual post-equip totals and gains/losses after caps, Market previews the same build without buying. Class guide shows recommended stats and each class's four skills with descriptions, base MP, cooldown, damage and chant. Equipment glossary included. No new modes or balance changes. All 33 native suites passed; desktop and simulated mobile web navigation and language persistence verified.
 
