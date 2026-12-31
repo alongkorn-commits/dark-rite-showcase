@@ -4,6 +4,15 @@
 
 A portfolio showcase of **Dark Rite**, a game and reusable RPG starter-kit project. Project owner: Alongkorn Kaeoklan. AI-assisted design, original artwork, implementation, and QA. The full game source and commercial asset masters are maintained separately in a private repository.
 
+## Clean Mobile Combat & Menus 0.20.0
+New purpose-built mobile control layout: fixed left joystick, distinct utility/skill docks, large right attack and dash, unobstructed arena center. Full-screen bag with temporary vs recovered gear, paginated equipment and clear actions; paginated blessings and skill details with costs/cooldowns/description. Desktop controls preserved. 29 native regression suites and real exported desktop/mobile touch browser checks passed.
+
+![Clean mobile combat layout](media/mobile_layout_dark.png)
+![Organized mobile bag](media/mobile_layout_bag.png)
+![Mobile skill guide](media/mobile_layout_skills.png)
+
+[Windows demo 0.20.0](https://github.com/alongkorn-commits/dark-rite-showcase/releases/tag/v0.20.0-demo)
+
 ## Lantern Rite: Seal the Living Krasue 0.19.0
 Light two of three lanterns and sustain the sealing ritual while Krasue remains alive. Protect marked flames, relight and choose a safe channel or quick pact that temporarily suppresses the spirit companion. Independent personal record and instant retry, no ordinary loot or hunt advancement. All six action-only runs (three disciplines, both pacts) completed while the boss was alive. 28 native regression suites passed.
 
