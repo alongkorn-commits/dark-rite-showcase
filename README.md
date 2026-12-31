@@ -4,6 +4,15 @@
 
 A portfolio showcase of **Dark Rite**, a game and reusable RPG starter-kit project. Project owner: Alongkorn Kaeoklan. AI-assisted design, original artwork, implementation, and QA. The full game source and commercial asset masters are maintained separately in a private repository.
 
+## Lantern Rite: Seal the Living Krasue 0.19.0
+Light two of three lanterns and sustain the sealing ritual while Krasue remains alive. Protect marked flames, relight and choose a safe channel or quick pact that temporarily suppresses the spirit companion. Independent personal record and instant retry, no ordinary loot or hunt advancement. All six action-only runs (three disciplines, both pacts) completed while the boss was alive. 28 native regression suites passed.
+
+![Lantern Rite selector](media/lantern_picker.png)
+![Krasue marks a lantern](media/lantern_marked.png)
+![Ritual complete](media/lantern_sealed.png)
+
+[Windows demo 0.19.0](https://github.com/alongkorn-commits/dark-rite-showcase/releases/tag/v0.19.0-demo)
+
 ## Yantra Vigil & Spirit Gauntlet 0.18.0
 Two distinct modes in addition to Expedition. Guard a destructible ritual seal in Yantra Vigil and fight only the named guardians in the timed Spirit Gauntlet. Separate records, bonus rewards, legacy save compatibility, and the existing six-realm progression gate. 26 native regression suites passed. Three disciplines cleared both new modes and farmed builds cleared the six-guardian Gauntlet.
 
