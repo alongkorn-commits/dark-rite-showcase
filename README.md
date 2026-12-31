@@ -4,6 +4,14 @@
 
 A portfolio showcase of **Dark Rite**, a game and reusable RPG starter-kit project. Project owner: Alongkorn Kaeoklan. AI-assisted design, original artwork, implementation, and QA. The full game source and commercial asset masters are maintained separately in a private repository.
 
+## Spirit Companions 0.16.0
+Six animated guardian companions, one active per expedition. Unlock by banked hunts and collected guardian signature gear, rank up with Essence. Strike, mana recovery, guard, area slow, recovery strike, or multi-target attacks. 21 native regression suites passed. No SSS+ required; unchanged 1-in-10-million bonus roll.
+
+![Spirit sanctuary](media/spirit_sanctuary.png)
+![Celestial Fledgling in combat](media/spirit_garuda_combat.png)
+
+[Windows demo 0.16.0](https://github.com/alongkorn-commits/dark-rite-showcase/releases/tag/v0.16.0-demo)
+
 ## First Hunt & Safe Retreat 0.15.0
 
 [Download Windows 0.15.0](https://github.com/alongkorn-commits/dark-rite-showcase/releases/tag/v0.15.0-demo) · [Play the browser demo](https://alongkorn-commits.github.io/dark-rite-showcase/) (desktop and mobile, rotate phones to landscape).
