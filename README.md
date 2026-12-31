@@ -1,10 +1,20 @@
-# DARK RITE — THREE REALMS
+# DARK RITE — SIX REALMS
 
 **2D top-down action RPG · Godot 4.8 / GDScript · Thai folklore-inspired dark fantasy**
 
 A portfolio showcase of **Dark Rite**, a game and reusable RPG starter-kit project. Project owner: Alongkorn Kaeoklan. AI-assisted design, original artwork, implementation, and QA. The full game source and commercial asset masters are maintained separately in a private repository.
 
-## Relics of the Six Guardians 0.13.0
+## Hunter Journal & Bounties 0.14.0
+
+[Download Windows 0.14.0](https://github.com/alongkorn-commits/dark-rite-showcase/releases/tag/v0.14.0-demo) · [Play the browser demo](https://alongkorn-commits.github.io/dark-rite-showcase/) (latest web update deploying).
+
+A dedicated illustrated Hunter Journal tracks six guardians, 18 class-specific signature relics, independent SSS+ discoveries, permanent kill counts and four milestone bounties per guardian (1/3/10/25 kills). See tactical advice and guaranteed loot before entering; claim earned essence and coin rewards once. The three solo elite realm bounties are doubled. Actual defeated guardians from completed expeditions, including defeat, are recorded once; saved checkpoints and receipt guards protect against duplicates. Older saves migrate only verified owned gear without inventing kill counts. 17 regression suites passed; exported browser and iPhone touch emulation passed.
+
+![First real earned hunt bounty (controlled QA)](media/journal_hunt_claim.png)
+![Advanced collection view (QA fixture)](media/journal_deep_bounties.png)
+![Exported mobile journal](media/journal_mobile.png)
+
+## Previous Relics of the Six Guardians 0.13.0
 
 [Download Windows 0.13.0](https://github.com/alongkorn-commits/dark-rite-showcase/releases/tag/v0.13.0-demo) · [Play the browser demo](https://alongkorn-commits.github.io/dark-rite-showcase/) (desktop and mobile, rotate phones to landscape).
 
