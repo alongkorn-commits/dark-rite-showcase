@@ -4,7 +4,20 @@
 
 A portfolio showcase of **Dark Rite**, a game and reusable RPG starter-kit project. Project owner: Alongkorn Kaeoklan. AI-assisted design, original artwork, implementation, and QA. The full game source and commercial asset masters are maintained separately in a private repository.
 
-## Pact & Evolution demo 0.11.0
+## Six Realms: Deep Rite 0.12.0
+
+[Download Windows 0.12.0](https://github.com/alongkorn-commits/dark-rite-showcase/releases/tag/v0.12.0-demo) · [Play browser demo](https://alongkorn-commits.github.io/dark-rite-showcase/) (web update deploying).
+
+Three new solo guardians and original Thai-inspired arenas: Nang Tani (Banyan Grove), Pret (Ashen Crematorium), Fallen Garuda (Celestial Gate). First complete the training route, reach Power III and equip two rare-or-better items on the chosen class to unlock Deep Rite. Three-phase elite boss patterns, armor and exposure, final frenzy at 25% HP, guaranteed Epic+ gear. Class balance buffs: Black Magic +22% movement / faster dash; Temple Priest -28% chant duration and -15% skill cooldown; Relic Master +25% trap damage and brief concealment on dash.
+
+All 15 automated suites passed. Three fully farmed class test expeditions cleared the six realms; minimum-gear Priest fell at the final guardian. Desktop and iPhone-sized Chrome touch emulation passed.
+
+![Deep Rite village](media/deep_village.png)
+![Nang Tani](media/deep_realm_4.png)
+![Pret](media/deep_realm_5.png)
+![Fallen Garuda](media/deep_realm_6.png)
+
+## Previous Pact & Evolution demo 0.11.0
 
 **[Play the browser demo (desktop and mobile)](https://alongkorn-commits.github.io/dark-rite-showcase/)** · [Download the latest Windows demo](https://github.com/alongkorn-commits/dark-rite-showcase/releases/tag/v0.11.0-demo).
 
