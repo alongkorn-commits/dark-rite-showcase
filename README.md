@@ -4,6 +4,13 @@
 
 A portfolio showcase of **Dark Rite**, a game and reusable RPG starter-kit project. Project owner: Alongkorn Kaeoklan. AI-assisted design, original artwork, implementation, and QA. The full game source and commercial asset masters are maintained separately in a private repository.
 
+## Original Soundscape 0.28.0
+Three independent musical themes for Home, exploration and boss fights, with 29 sound-effect cues for the three classes, guardians, loot and victory. High-priority danger cues and smoothly changing atmosphere; independent saved Music/SFX controls in the existing Home and Run Bag (native F4/F3 optional). Original audio created for Dark Rite. No new mode or balance change. All 40 native suites and exported desktop/touch-emulated browser audio checks passed: output after gesture, sound effects with music off, complete mute and preference persistence. Legacy save migration and Windows startup verified. Physical mobile hardware has not been tested.
+
+**[Play latest browser demo](https://alongkorn-commits.github.io/dark-rite-showcase/)** | [Windows demo 0.28.0](https://github.com/alongkorn-commits/dark-rite-showcase/releases/tag/v0.28.0-demo)
+
+![Separate audio controls in the actual exported touch browser](media/audio_bag_touch.png)
+
 ## Hunter Preparation & Combat Readability 0.27.0
 A compact context-aware preparation action in the existing Village panel uses real owned equipment, class, actual capped stat changes and affordable forge costs. It opens the existing Armory, Set Planner, Forge, Rites or Journal; no automatic equipment change or spend. Choosing a valid nine-realm route stays selected during prep, while losing the eligibility gate safely returns to Training. A new personal danger ring and boss-line alert show possible imminent attack collision even behind mobile thumb controls, without changing enemy behavior, hitboxes or difficulty. 39 native suites passed: all three Epic-geared classes banked a first Garuda victory and cleared Naga on the next run without SSS+ or additional spending. Real exported touch Web used that banked profile, reviewed and confirmed exact equipment, retained nine realms and preserved currency, gear and progress across two browser restarts. Old save migration also passed; physical phone runtime not tested.
 
