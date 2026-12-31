@@ -4,6 +4,15 @@
 
 A portfolio showcase of **Dark Rite**, a game and reusable RPG starter-kit project. Project owner: Alongkorn Kaeoklan. AI-assisted design, original artwork, implementation, and QA. The full game source and commercial asset masters are maintained separately in a private repository.
 
+## Set Source Planner 0.25.0
+Tap a set family to see owned or missing slots, accurate guardian signature sources, alternate owned items and actual capped full-build preview. Complete-set equip requires review and validates all three item IDs; incomplete sets never cause partial changes. No new modes, lost equipment or spent currency. The Hunter Journal identifies each signature's family. 35 native regression suites and actual exported touch-browser persistence checks passed in Thai and English.
+
+![Missing set pieces and their sources](media/planner_missing_th.png)
+![Select complete set and compare stats](media/planner_ready_th.png)
+![Late set source guidance](media/planner_late_th.png)
+
+[Windows demo 0.25.0](https://github.com/alongkorn-commits/dark-rite-showcase/releases/tag/v0.25.0-demo)
+
 ## Equipment Sets, Enhancement Forge & Saved Builds 0.24.0
 Six distinct Rare+ equipment sets, two per discipline, with actual two-piece stat and three-piece combat bonuses. Workshop Armory has an expandable rarity/set/protection filter, item locking, three saved equipment/path builds per class and two focused nested pages for sets and forge. Guaranteed enhancement to +5 and up to 20 reviewed single-affix rerolls, preserving class, rarity, set and identity. No real payments or new game modes. 34 native regression suites passed and actual exported touch-browser save/reopen checks preserved exactly two Build saves, enhancements, locks and currency.
 
